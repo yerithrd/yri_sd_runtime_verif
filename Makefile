@@ -60,8 +60,6 @@ SOURCES       = src/YRI_CPP_MONITOR.cpp \
 		src/utils/yri_sd_runtime_verif_VIEWER_Filterer.cpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.cpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp \
 		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.CPP _generated/qrc_yri_sd_runtime_verif.cpp \
 		_generated/moc_YRI_CPP_MONITOR.cpp \
 		_generated/moc_YRI_CPP_MONITOR_EDGE.cpp \
@@ -71,9 +69,7 @@ SOURCES       = src/YRI_CPP_MONITOR.cpp \
 		_generated/moc_YRI_CPP_MONITOR_TRACE_EVENT.cpp \
 		_generated/moc_YRI_CPP_UTILS.cpp \
 		_generated/moc_YRI_CPP_MONITOR_recovery_Object.cpp \
-		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp \
-		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp \
-		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp
+		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp
 OBJECTS       = _generated/YRI_CPP_MONITOR.o \
 		_generated/YRI_CPP_MONITOR_EDGE.o \
 		_generated/YRI_CPP_MONITOR_EVENT.o \
@@ -85,8 +81,6 @@ OBJECTS       = _generated/YRI_CPP_MONITOR.o \
 		_generated/yri_sd_runtime_verif_VIEWER_Filterer.o \
 		_generated/YRI_CPP_MONITOR_recovery_Object.o \
 		_generated/YRI_CPP_MONITOR_recovery_SQL_INSERT.o \
-		_generated/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.o \
-		_generated/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.o \
 		_generated/YRI_CPP_notinset_inset_TRACE_expression.o \
 		_generated/qrc_yri_sd_runtime_verif.o \
 		_generated/moc_YRI_CPP_MONITOR.o \
@@ -97,9 +91,7 @@ OBJECTS       = _generated/YRI_CPP_MONITOR.o \
 		_generated/moc_YRI_CPP_MONITOR_TRACE_EVENT.o \
 		_generated/moc_YRI_CPP_UTILS.o \
 		_generated/moc_YRI_CPP_MONITOR_recovery_Object.o \
-		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.o \
-		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.o \
-		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.o
+		_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.o
 DIST          = /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/spec_pre.prf \
 		/usr/lib/x86_64-linux-gnu/qt5/mkspecs/common/unix.conf \
 		/usr/lib/x86_64-linux-gnu/qt5/mkspecs/common/linux.conf \
@@ -198,8 +190,6 @@ DIST          = /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/spec_pre.prf \
 		src/utils/yri_sd_runtime_verif_VIEWER_Filterer.hpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp \
 		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP src/YRI_CPP_MONITOR.cpp \
 		src/YRI_CPP_MONITOR_EDGE.cpp \
 		src/YRI_CPP_MONITOR_EVENT.cpp \
@@ -211,8 +201,6 @@ DIST          = /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/spec_pre.prf \
 		src/utils/yri_sd_runtime_verif_VIEWER_Filterer.cpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.cpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp \
 		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.CPP
 QMAKE_TARGET  = yri_sd_runtime_verif
 DESTDIR       = lib/
@@ -425,8 +413,8 @@ distdir: FORCE
 	$(COPY_FILE) --parents $(DIST) $(DISTDIR)/
 	$(COPY_FILE) --parents yri_sd_runtime_verif.qrc $(DISTDIR)/
 	$(COPY_FILE) --parents /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/data/dummy.cpp $(DISTDIR)/
-	$(COPY_FILE) --parents src/YRI_CPP_MONITOR.hpp src/YRI_CPP_MONITOR_EDGE.hpp src/YRI_CPP_MONITOR_EVENT.hpp src/YRI_CPP_MONITOR_object.hpp src/YRI_CPP_MONITOR_STATE.hpp src/YRI_CPP_MONITOR_TRACE_EVENT.hpp src/utils/YRI_CPP_MONITOR_ERP-database.hpp src/utils/YRI_CPP_UTILS.hpp src/utils/yri_sd_runtime_verif_VIEWER_Filterer.hpp src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP $(DISTDIR)/
-	$(COPY_FILE) --parents src/YRI_CPP_MONITOR.cpp src/YRI_CPP_MONITOR_EDGE.cpp src/YRI_CPP_MONITOR_EVENT.cpp src/YRI_CPP_MONITOR_object.cpp src/YRI_CPP_MONITOR_STATE.cpp src/YRI_CPP_MONITOR_TRACE_EVENT.cpp src/utils/YRI_CPP_MONITOR_ERP-database.cpp src/utils/YRI_CPP_UTILS.cpp src/utils/yri_sd_runtime_verif_VIEWER_Filterer.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.CPP $(DISTDIR)/
+	$(COPY_FILE) --parents src/YRI_CPP_MONITOR.hpp src/YRI_CPP_MONITOR_EDGE.hpp src/YRI_CPP_MONITOR_EVENT.hpp src/YRI_CPP_MONITOR_object.hpp src/YRI_CPP_MONITOR_STATE.hpp src/YRI_CPP_MONITOR_TRACE_EVENT.hpp src/utils/YRI_CPP_MONITOR_ERP-database.hpp src/utils/YRI_CPP_UTILS.hpp src/utils/yri_sd_runtime_verif_VIEWER_Filterer.hpp src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP $(DISTDIR)/
+	$(COPY_FILE) --parents src/YRI_CPP_MONITOR.cpp src/YRI_CPP_MONITOR_EDGE.cpp src/YRI_CPP_MONITOR_EVENT.cpp src/YRI_CPP_MONITOR_object.cpp src/YRI_CPP_MONITOR_STATE.cpp src/YRI_CPP_MONITOR_TRACE_EVENT.cpp src/utils/YRI_CPP_MONITOR_ERP-database.cpp src/utils/YRI_CPP_UTILS.cpp src/utils/yri_sd_runtime_verif_VIEWER_Filterer.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.CPP $(DISTDIR)/
 
 
 clean: compiler_clean 
@@ -465,9 +453,9 @@ compiler_moc_predefs_clean:
 _generated/moc_predefs.h: /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/data/dummy.cpp
 	g++ -pipe -g -fPIC -Wall -Wextra -dM -E -o _generated/moc_predefs.h /usr/lib/x86_64-linux-gnu/qt5/mkspecs/features/data/dummy.cpp
 
-compiler_moc_header_make_all: _generated/moc_YRI_CPP_MONITOR.cpp _generated/moc_YRI_CPP_MONITOR_EDGE.cpp _generated/moc_YRI_CPP_MONITOR_EVENT.cpp _generated/moc_YRI_CPP_MONITOR_object.cpp _generated/moc_YRI_CPP_MONITOR_STATE.cpp _generated/moc_YRI_CPP_MONITOR_TRACE_EVENT.cpp _generated/moc_YRI_CPP_UTILS.cpp _generated/moc_YRI_CPP_MONITOR_recovery_Object.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp
+compiler_moc_header_make_all: _generated/moc_YRI_CPP_MONITOR.cpp _generated/moc_YRI_CPP_MONITOR_EDGE.cpp _generated/moc_YRI_CPP_MONITOR_EVENT.cpp _generated/moc_YRI_CPP_MONITOR_object.cpp _generated/moc_YRI_CPP_MONITOR_STATE.cpp _generated/moc_YRI_CPP_MONITOR_TRACE_EVENT.cpp _generated/moc_YRI_CPP_UTILS.cpp _generated/moc_YRI_CPP_MONITOR_recovery_Object.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp
 compiler_moc_header_clean:
-	-$(DEL_FILE) _generated/moc_YRI_CPP_MONITOR.cpp _generated/moc_YRI_CPP_MONITOR_EDGE.cpp _generated/moc_YRI_CPP_MONITOR_EVENT.cpp _generated/moc_YRI_CPP_MONITOR_object.cpp _generated/moc_YRI_CPP_MONITOR_STATE.cpp _generated/moc_YRI_CPP_MONITOR_TRACE_EVENT.cpp _generated/moc_YRI_CPP_UTILS.cpp _generated/moc_YRI_CPP_MONITOR_recovery_Object.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp
+	-$(DEL_FILE) _generated/moc_YRI_CPP_MONITOR.cpp _generated/moc_YRI_CPP_MONITOR_EDGE.cpp _generated/moc_YRI_CPP_MONITOR_EVENT.cpp _generated/moc_YRI_CPP_MONITOR_object.cpp _generated/moc_YRI_CPP_MONITOR_STATE.cpp _generated/moc_YRI_CPP_MONITOR_TRACE_EVENT.cpp _generated/moc_YRI_CPP_UTILS.cpp _generated/moc_YRI_CPP_MONITOR_recovery_Object.cpp _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp
 _generated/moc_YRI_CPP_MONITOR.cpp: src/YRI_CPP_MONITOR.hpp \
 		src/utils/YRI_CPP_UTILS.hpp \
 		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP \
@@ -543,28 +531,6 @@ _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp: src/yri-recovery/YRI_CPP
 		/usr/lib/qt5/bin/moc
 	/usr/lib/qt5/bin/moc $(DEFINES) --include /home/jhnissi/yri_sd_runtime_verif/_generated/moc_predefs.h -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/home/jhnissi/yri_sd_runtime_verif -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtSql -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I/usr/include/c++/10 -I/usr/include/x86_64-linux-gnu/c++/10 -I/usr/include/c++/10/backward -I/usr/lib/gcc/x86_64-linux-gnu/10/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp -o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp
 
-_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp: src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp \
-		src/YRI_CPP_MONITOR.hpp \
-		src/utils/YRI_CPP_UTILS.hpp \
-		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP \
-		src/YRI_CPP_MONITOR_object.hpp \
-		_generated/moc_predefs.h \
-		/usr/lib/qt5/bin/moc
-	/usr/lib/qt5/bin/moc $(DEFINES) --include /home/jhnissi/yri_sd_runtime_verif/_generated/moc_predefs.h -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/home/jhnissi/yri_sd_runtime_verif -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtSql -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I/usr/include/c++/10 -I/usr/include/x86_64-linux-gnu/c++/10 -I/usr/include/c++/10/backward -I/usr/lib/gcc/x86_64-linux-gnu/10/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp -o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp
-
-_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp: src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp \
-		src/YRI_CPP_MONITOR.hpp \
-		src/utils/YRI_CPP_UTILS.hpp \
-		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP \
-		src/YRI_CPP_MONITOR_object.hpp \
-		_generated/moc_predefs.h \
-		/usr/lib/qt5/bin/moc
-	/usr/lib/qt5/bin/moc $(DEFINES) --include /home/jhnissi/yri_sd_runtime_verif/_generated/moc_predefs.h -I/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -I/home/jhnissi/yri_sd_runtime_verif -I/usr/include/x86_64-linux-gnu/qt5 -I/usr/include/x86_64-linux-gnu/qt5/QtSql -I/usr/include/x86_64-linux-gnu/qt5/QtCore -I/usr/include/c++/10 -I/usr/include/x86_64-linux-gnu/c++/10 -I/usr/include/c++/10/backward -I/usr/lib/gcc/x86_64-linux-gnu/10/include -I/usr/local/include -I/usr/include/x86_64-linux-gnu -I/usr/include src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp -o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp
-
 compiler_moc_objc_header_make_all:
 compiler_moc_objc_header_clean:
 compiler_moc_source_make_all:
@@ -586,10 +552,8 @@ _generated/YRI_CPP_MONITOR.o: src/YRI_CPP_MONITOR.cpp src/YRI_CPP_MONITOR.hpp \
 		src/YRI_CPP_MONITOR_EDGE.hpp \
 		src/YRI_CPP_MONITOR_STATE.hpp \
 		src/YRI_CPP_MONITOR_EVENT.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp \
 		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp \
 		src/utils/YRI_CPP_MONITOR_ERP-database.hpp
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/YRI_CPP_MONITOR.o src/YRI_CPP_MONITOR.cpp
 
@@ -657,26 +621,6 @@ _generated/YRI_CPP_MONITOR_recovery_SQL_INSERT.o: src/yri-recovery/YRI_CPP_MONIT
 		src/YRI_CPP_MONITOR_STATE.hpp
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/YRI_CPP_MONITOR_recovery_SQL_INSERT.o src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp
 
-_generated/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.o: src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp \
-		src/YRI_CPP_MONITOR.hpp \
-		src/utils/YRI_CPP_UTILS.hpp \
-		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP \
-		src/YRI_CPP_MONITOR_object.hpp \
-		src/YRI_CPP_MONITOR_STATE.hpp
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.o src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp
-
-_generated/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.o: src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp \
-		src/yri-recovery/YRI_CPP_MONITOR_recovery_Object.hpp \
-		src/YRI_CPP_MONITOR.hpp \
-		src/utils/YRI_CPP_UTILS.hpp \
-		src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP \
-		src/YRI_CPP_MONITOR_object.hpp \
-		src/YRI_CPP_MONITOR_STATE.hpp
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.o src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp
-
 _generated/YRI_CPP_notinset_inset_TRACE_expression.o: src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.CPP src/yri-expressions-conditions/YRI_CPP_notinset_inset_TRACE_expression.HPP \
 		src/YRI_CPP_MONITOR_EVENT.hpp \
 		src/utils/YRI_CPP_UTILS.hpp \
@@ -712,12 +656,6 @@ _generated/moc_YRI_CPP_MONITOR_recovery_Object.o: _generated/moc_YRI_CPP_MONITOR
 
 _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.o: _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp 
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT.cpp
-
-_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.o: _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp 
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.cpp
-
-_generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.o: _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp 
-	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.o _generated/moc_YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.cpp
 
 ####### Install
 

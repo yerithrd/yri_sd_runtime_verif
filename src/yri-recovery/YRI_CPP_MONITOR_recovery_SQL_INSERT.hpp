@@ -14,11 +14,6 @@
 class YRI_CPP_MONITOR_STATE;
 
 
-/**
- * WE ONLY SUPPORT "MISSING DATABASE TABLE COLUMN VALUE DEFINITION" as
- * DESCRIBED IN yerith_qvge user's guide (https://zenodo.org/record/8387240).
- */
-
 class YRI_CPP_MONITOR_recovery_SQL_INSERT : public YRI_CPP_MONITOR_recovery_Object
 {
 	Q_OBJECT

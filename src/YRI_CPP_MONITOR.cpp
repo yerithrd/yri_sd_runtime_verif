@@ -12,8 +12,7 @@
 #include "YRI_CPP_MONITOR_STATE.hpp"
 
 
-#include "src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post.hpp"
-#include "src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre.hpp"
+#include "src/yri-recovery/YRI_CPP_MONITOR_recovery_SQL_INSERT.hpp"
 
 
 #include "utils/YRI_CPP_MONITOR_ERP-database.hpp"
@@ -191,36 +190,18 @@ void YRI_CPP_MONITOR::
     if (0 != a_previous_source_state &&
         0 != an_error_accepting_state)
     {
-        if (!an_error_accepting_state->Get_POST_CONDITION_IN().isEmpty())
-        {
-            QDEBUG_STRING_OUTPUT_1("*** execute_RECOVERY_SQL_QUERY_from_accepting_error_state - INSERT SQL QUERY (in_post)");
-
-            YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post
-                    execute_recovery_Sql_query_string_OBJECT__in_post(this,
-                                                                      a_previous_source_state,
-                                                                      an_error_accepting_state);
-
-            execute_recovery_Sql_query_string_OBJECT__in_post.RUN_SQL_query_string();
-        }
-        else if (!an_error_accepting_state->Get_PRE_CONDITION_notIN().isEmpty())
-        {
-            QDEBUG_STRING_OUTPUT_1("*** execute_RECOVERY_SQL_QUERY_from_accepting_error_state - INSERT SQL QUERY (not_in_pre)");
+            QDEBUG_STRING_OUTPUT_1("*** execute_RECOVERY_SQL_QUERY_from_accepting_error_state - INSERT SQL QUERY");
 
             YRI_CPP_MONITOR_recovery_SQL_INSERT
-                    execute_recovery_Sql_query_string_OBJECT__not_in_pre(this,
+                    execute_recovery_Sql_query_string_OBJECT__insert(this,
                                                                       a_previous_source_state,
                                                                       an_error_accepting_state);
 
-            execute_recovery_Sql_query_string_OBJECT__not_in_pre.RUN_SQL_query_string();
-        }
+            execute_recovery_Sql_query_string_OBJECT__insert.RUN_SQL_query_string();
     }
 }
 
 
-/**
- * WE ONLY SUPPORT "MISSING DATABASE TABLE COLUMN VALUE DEFINITION" as
- * DESCRIBED IN yerith_qvge user's guide (https://zenodo.org/record/8387240).
- */
 void YRI_CPP_MONITOR::set_Recovery_action(YRI_CPP_MONITOR_STATE *a_previous_source_state,
                                          YRI_CPP_MONITOR_STATE *an_error_accepting_state)
 {
@@ -238,22 +219,12 @@ void YRI_CPP_MONITOR::set_Recovery_action(YRI_CPP_MONITOR_STATE *a_previous_sour
 
     YRI_CPP_MONITOR_recovery_SQL_INSERT *a_recovery_Sql_Insert = 0;
 
-    if (!an_error_accepting_state->Get_POST_CONDITION_IN().isEmpty())
-    {
-        QDEBUG_STRING_OUTPUT_1("*** YRI_CPP_MONITOR::set_Recovery_action - INSERT SQL QUERY (in_post)");
+    QDEBUG_STRING_OUTPUT_1("*** YRI_CPP_MONITOR::set_Recovery_action - INSERT SQL QUERY ");
 
-        a_recovery_Sql_Insert = new YRI_CPP_MONITOR_recovery_SQL_INSERT__in_post(this,
-                a_previous_source_state,
-                an_error_accepting_state);
-    }
-    else if (!an_error_accepting_state->Get_PRE_CONDITION_notIN().isEmpty())
-    {
-        QDEBUG_STRING_OUTPUT_1("*** YRI_CPP_MONITOR::set_Recovery_action - INSERT SQL QUERY (not_in_pre)");
+    a_recovery_Sql_Insert = new YRI_CPP_MONITOR_recovery_SQL_INSERT(this,
+                                                                    a_previous_source_state,
+                                                                    an_error_accepting_state);
 
-        a_recovery_Sql_Insert = new YRI_CPP_MONITOR_recovery_SQL_INSERT__not_in_pre(this,
-                a_previous_source_state,
-                an_error_accepting_state);
-    }
 
     if (0 != a_recovery_Sql_Insert)
     {
